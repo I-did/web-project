@@ -1,12 +1,16 @@
 <script setup lang="ts">
+import AppFooter from './components/layout/AppFooter.vue';
 import AppHeader from './components/layout/AppHeader.vue';
 </script>
+
 <template>
-  <div class="app-shell">
+  <div class="flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased">
     <AppHeader />
-    <main id="main-content"><RouterView /></main>
-    <footer class="site-footer">
-      <div class="container footer-inner">КБЖУ · Учебный проект, 2026</div>
-    </footer>
+
+    <main id="main-content" class="flex-1">
+      <RouterView />
+    </main>
+
+    <AppFooter />
   </div>
 </template>

@@ -51,6 +51,7 @@ services:
       PUBLIC_URL: http://localhost:8055
       CORS_ENABLED: 'true'
       CORS_ORIGIN: http://localhost:5173
+      EXTENSIONS_AUTO_RELOAD: 'true'
     volumes:
       - ./app/directus/uploads:/directus/uploads
       - ./app/directus/extensions:/directus/extensions
