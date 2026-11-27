@@ -1,7 +1,6 @@
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { MultipleChoiceStep, NumbersStep, SingleChoiceStep } from '@/entities/questionnaire/model/Step';
-import { errorMessage } from '@/shared/api/http';
 import { useQuestionnaireStore } from '@/features/questionnaire/model/store';
 
 export function useQuestionnairePage() {
@@ -75,9 +74,8 @@ export function useQuestionnairePage() {
     submissionError.value = '';
     try {
       await store.submit();
-      // await router.push('/dashboard');
     } catch (e) {
-      submissionError.value = errorMessage(e);
+      console.warn(e);
     }
   }
 
