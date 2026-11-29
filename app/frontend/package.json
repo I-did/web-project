@@ -7,8 +7,8 @@
     "dev": "vite",
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
-    "test:unit": "vitest",
-    "test:e2e": "playwright test",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "build-only": "vite build",
     "type-check": "vue-tsc --build"
   },
@@ -28,6 +28,7 @@
     "@vitejs/plugin-vue": "^6.0.8",
     "@vue/test-utils": "^2.5.0",
     "@vue/tsconfig": "^0.9.1",
+    "@pinia/testing": "^0.1.7",
     "jsdom": "^30.0.1",
     "npm-run-all2": "^9.0.3",
     "typescript": "~6.0.0",

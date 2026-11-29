@@ -1,18 +1,15 @@
 import { defineStore } from 'pinia';
 import { computed, ref } from 'vue';
-import { MultipleChoiceStep, SingleChoiceStep } from '@/entities/questionnaire/model/Step';
-import { type QuestionnaireAnswers, type Answer } from '@/entities/questionnaire/model/types';
-import { steps, pruneInvisibleAnswers } from '@/entities/questionnaire/model/steps';
+import { MultipleChoiceStep, SingleChoiceStep, type Step } from '@/entities/questionnaire/model/Step';
+import type { Answer, QuestionnaireAnswers } from '@/entities/questionnaire/model/types';
+import { steps } from '@/entities/questionnaire/model/steps';
+import { pruneInvisibleAnswers } from '@shared/questionnaire/validate';
+import type { Macros } from '@shared/nutrition';
 
 export type { QuestionnaireAnswers };
+export type { Macros };
 
 export type ChoiceResult = { ok: true; advance: boolean } | { ok: false; error: string };
-
-export interface Macros {
-  proteins: number;
-  fats: number;
-  carbs: number;
-}
 
 export interface NutritionResult {
   bmr?: number;
@@ -35,7 +32,7 @@ export const useQuestionnaireStore = defineStore('questionnaire', () => {
       visible.value.findIndex((s) => s.id === currentId.value)
     )
   );
-  const current = computed(() => visible.value[index.value]);
+  const current = computed<Step | undefined>(() => visible.value[index.value]);
   const isLast = computed(() => index.value === visible.value.length - 1);
 
   function setAnswer(id: string, value: Answer) {
@@ -43,7 +40,6 @@ export const useQuestionnaireStore = defineStore('questionnaire', () => {
     pruneInvisibleAnswers(answers.value);
   }
 
-  /** Применяет клик по варианту. Возвращает, нужно ли автоматически идти дальше. */
   function applyChoice(value: string): ChoiceResult {
     const step = current.value;
     if (!step) return { ok: true, advance: false };
@@ -67,6 +63,13 @@ export const useQuestionnaireStore = defineStore('questionnaire', () => {
     return current.value?.validate(answers.value) ?? null;
   }
 
+  function goTo(id: string): boolean {
+    const step = visible.value.find((s) => s.id === id);
+    if (!step) return false;
+    currentId.value = step.id;
+    return true;
+  }
+
   function next(): boolean {
     if (!current.value || isLast.value) return false;
     const nextStep = visible.value[index.value + 1];
@@ -81,24 +84,25 @@ export const useQuestionnaireStore = defineStore('questionnaire', () => {
   }
 
   async function submit() {
-    // loading.value = true;
-
     loading.value = true;
-    // result.value = null; // сбрасываем предыдущий результат
-
+    result.value = null;
     try {
       const response = await fetch('http://localhost:8055/calc-nutrition/submit', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(answers.value),
       });
-      if (!response.ok) throw new Error('Network response was not ok');
+
       const data = await response.json();
-      console.log(data);
-    } catch (error) {
-      console.error('Error:', error);
+
+      if (!response.ok || data?.success === false) {
+        throw new Error(data?.error ?? 'Не удалось получить план питания');
+      }
+
+      result.value = {
+        ...data.nutrition,
+        meal_plan: data.meals,
+      };
     } finally {
       loading.value = false;
     }
@@ -115,6 +119,7 @@ export const useQuestionnaireStore = defineStore('questionnaire', () => {
     setAnswer,
     applyChoice,
     validateCurrent,
+    goTo,
     next,
     back,
     submit,

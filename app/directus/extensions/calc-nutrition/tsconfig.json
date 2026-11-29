@@ -22,10 +22,11 @@
 		"forceConsistentCasingInFileNames": true,
 		"allowSyntheticDefaultImports": true,
 		"isolatedModules": true,
-		"rootDir": "./src"
+		"rootDir": "../../../"
 	},
 	"include": [
 		"./src/**/*.ts",
-		"../../../frontend/src/**/*.ts"
+		"../../../frontend/src/**/*.ts",
+		"../../../shared/**/*" 
 	]
 }
