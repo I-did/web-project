@@ -1,27 +1,13 @@
-<script setup lang="ts">
-import { useAuthStore } from '../../stores/auth';
-import { useRouter } from 'vue-router';
-
-const auth = useAuthStore();
-const router = useRouter();
-
-function logout() {
-  auth.logout();
-  void router.push('/login');
-}
-</script>
-
 <template>
-  <header class="site-header">
-    <div class="container header-inner">
-      <RouterLink to="/" class="brand">КБЖУ</RouterLink>
-      <nav class="main-nav" aria-label="Основная навигация">
-        <RouterLink to="/">Главная</RouterLink>
-        <RouterLink to="/questionnaire">Анкета</RouterLink>
-        <RouterLink to="/dashboard">Личный кабинет</RouterLink>
-      </nav>
-      <button v-if="auth.isAuthenticated" class="text-button" @click="logout">Выйти</button>
-      <RouterLink v-else to="/login" class="header-login">Войти</RouterLink>
+  <header
+    class="sticky top-0 z-50 border-b border-slate-200/60 bg-white/70 backdrop-blur-md supports-[backdrop-filter]:bg-white/60"
+  >
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <RouterLink
+        to="/"
+        class="flex items-center gap-2 text-xl font-bold tracking-tight text-slate-900 transition-colors hover:text-emerald-700"
+        >Фитнес-марафон</RouterLink
+      >
     </div>
   </header>
 </template>

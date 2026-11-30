@@ -14,7 +14,6 @@ services:
       timeout: 5s
       retries: 20
 
-  # Однократная подготовка Directus: системные таблицы, затем схема приложения.
   directus-init:
     image: directus/directus:12.5.0
     restart: 'no'
@@ -51,6 +50,7 @@ services:
       PUBLIC_URL: http://localhost:8055
       CORS_ENABLED: 'true'
       CORS_ORIGIN: http://localhost:5173
+      EXTENSIONS_AUTO_RELOAD: 'true'
     volumes:
       - ./app/directus/uploads:/directus/uploads
       - ./app/directus/extensions:/directus/extensions
@@ -58,8 +58,6 @@ services:
       directus-init:
         condition: service_completed_successfully
 
-  # Отдельный контейнер импортирует данные только после старта HTTP API.
-  # Повторный запуск не должен создавать дубликатов.
   seed:
     image: node:22-alpine
     restart: 'no'

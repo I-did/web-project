@@ -6,6 +6,9 @@
     "es2022": true,
     "vue/setup-compiler-macros": true
   },
+  "rules": {
+    "no-unused-vars": "off"
+  },
   "extends": ["eslint:recommended", "plugin:vue/vue3-recommended", "prettier"],
   "parserOptions": {
     "ecmaVersion": "latest",

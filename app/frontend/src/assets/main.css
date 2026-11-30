@@ -1,4 +1,6 @@
-@import './base.css';
+@import 'tailwindcss';
+
+/* @import './base.css';
 
 * {
   box-sizing: border-box;
@@ -604,4 +606,4 @@ input:focus-visible {
   .wizard-top__caption {
     display: none;
   }
-}
+} */

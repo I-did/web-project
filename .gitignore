@@ -3,4 +3,7 @@ dist
 .DS_Store
 logfile
 *.log
-app/directus
+tmp/
+temp/
+*.tmp
+*.temp
