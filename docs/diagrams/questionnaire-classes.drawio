@@ -1,0 +1,158 @@
+<mxfile compressed="false" host="app.diagrams.net">
+  <diagram id="classes" name="Классы шагов анкеты">
+    <mxGraphModel dx="1954" dy="1040" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1540" pageHeight="852" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#263B3A;fontSize=32;fontStyle=1;spacing=0;" value="Классы шагов анкеты" vertex="1">
+          <mxGeometry height="46" width="1468" x="36" y="19" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#536967;fontSize=16;fontStyle=0;spacing=0;" value="Диаграмма классов" vertex="1">
+          <mxGeometry height="23" width="1466" x="37" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="Step" parent="1" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#FFFFFF;container=1;collapsible=0;" value="" vertex="1">
+          <mxGeometry height="290" width="550" x="495" y="113" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepheader" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#DDEFE8;" value="" vertex="1">
+          <mxGeometry height="62" width="550" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepname" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=22;fontStyle=3;" value="Step" vertex="1">
+          <mxGeometry height="31" width="550" y="3" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepdesc" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=15;" value="Абстрактный класс шага анкеты" vertex="1">
+          <mxGeometry height="25" width="550" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepa0" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ def: StepDefinition {abstract, readOnly}" vertex="1">
+          <mxGeometry height="24" width="550" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepa1" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ id: string {readOnly}" vertex="1">
+          <mxGeometry height="24" width="550" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepa2" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ title: string {readOnly}" vertex="1">
+          <mxGeometry height="24" width="550" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepa3" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ hint: string {readOnly}" vertex="1">
+          <mxGeometry height="24" width="550" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepa4" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ kind: «single» | «multiple» | «numbers» {readOnly}" vertex="1">
+          <mxGeometry height="24" width="550" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepsep" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;shape=line;strokeColor=#788E88;" value="" vertex="1">
+          <mxGeometry height="1" width="550" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepb0" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ isVisible(answers: QuestionnaireAnswers): boolean" vertex="1">
+          <mxGeometry height="24" width="550" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepb1" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ validate(answers: QuestionnaireAnswers): string | null" vertex="1">
+          <mxGeometry height="24" width="550" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="Stepb2" parent="Step" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ clearAnswer(answers: QuestionnaireAnswers): void" vertex="1">
+          <mxGeometry height="24" width="550" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStep" parent="1" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#FFFFFF;container=1;collapsible=0;" value="" vertex="1">
+          <mxGeometry height="170" width="462" x="35" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStepheader" parent="SingleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#DDEFE8;" value="" vertex="1">
+          <mxGeometry height="62" width="462" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStepname" parent="SingleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=22;fontStyle=1;" value="SingleChoiceStep" vertex="1">
+          <mxGeometry height="31" width="462" y="3" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStepdesc" parent="SingleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=15;" value="Выбор одного варианта" vertex="1">
+          <mxGeometry height="25" width="462" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStepa0" parent="SingleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ def: SingleChoiceStepDefinition {readOnly}" vertex="1">
+          <mxGeometry height="24" width="462" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStepa1" parent="SingleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ options: Choice[] {readOnly}" vertex="1">
+          <mxGeometry height="24" width="462" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStepsep" parent="SingleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;shape=line;strokeColor=#788E88;" value="" vertex="1">
+          <mxGeometry height="1" width="462" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="SingleChoiceStepb0" parent="SingleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ SingleChoiceStep(def: SingleChoiceStepDefinition)" vertex="1">
+          <mxGeometry height="24" width="462" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStep" parent="1" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#FFFFFF;container=1;collapsible=0;" value="" vertex="1">
+          <mxGeometry height="242" width="482" x="529" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepheader" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#DDEFE8;" value="" vertex="1">
+          <mxGeometry height="62" width="482" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepname" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=22;fontStyle=1;" value="MultipleChoiceStep" vertex="1">
+          <mxGeometry height="31" width="482" y="3" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepdesc" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=15;" value="Выбор нескольких вариантов" vertex="1">
+          <mxGeometry height="25" width="482" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepa0" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ def: MultipleChoiceStepDefinition {readOnly}" vertex="1">
+          <mxGeometry height="24" width="482" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepa1" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ options: Choice[] {readOnly}" vertex="1">
+          <mxGeometry height="24" width="482" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepa2" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ optional: boolean {readOnly}" vertex="1">
+          <mxGeometry height="24" width="482" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepa3" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ maxSelected: number | undefined {readOnly}" vertex="1">
+          <mxGeometry height="24" width="482" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepsep" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;shape=line;strokeColor=#788E88;" value="" vertex="1">
+          <mxGeometry height="1" width="482" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepb0" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ MultipleChoiceStep(def: MultipleChoiceStepDefinition)" vertex="1">
+          <mxGeometry height="24" width="482" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="MultipleChoiceStepb1" parent="MultipleChoiceStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ toggle(current: string[], value: string): ToggleResult" vertex="1">
+          <mxGeometry height="24" width="482" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStep" parent="1" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#FFFFFF;container=1;collapsible=0;" value="" vertex="1">
+          <mxGeometry height="194" width="462" x="1043" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepheader" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=#263B3A;strokeWidth=1.5;fillColor=#DDEFE8;" value="" vertex="1">
+          <mxGeometry height="62" width="462" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepname" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=22;fontStyle=1;" value="NumbersStep" vertex="1">
+          <mxGeometry height="31" width="462" y="3" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepdesc" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;fontSize=15;" value="Ввод числовых параметров" vertex="1">
+          <mxGeometry height="25" width="462" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepa0" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ def: NumbersStepDefinition {readOnly}" vertex="1">
+          <mxGeometry height="24" width="462" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepa1" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=16;" value="+ fields: NumberField[] {readOnly}" vertex="1">
+          <mxGeometry height="24" width="462" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepsep" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;shape=line;strokeColor=#788E88;" value="" vertex="1">
+          <mxGeometry height="1" width="462" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepb0" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ NumbersStep(def: NumbersStepDefinition)" vertex="1">
+          <mxGeometry height="24" width="462" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="NumbersStepb1" parent="NumbersStep" style="fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;spacingLeft=14;fontSize=15;" value="+ clearAnswer(answers: QuestionnaireAnswers): void" vertex="1">
+          <mxGeometry height="24" width="462" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="inheritSingleChoiceStep" edge="1" parent="1" source="SingleChoiceStep" style="strokeColor=#263B3A;strokeWidth=1.5;endSize=9;rounded=0;edgeStyle=none;fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;endSize=14;exitX=0.5;exitY=0;entryX=0.2;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="Step" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="266" y="455" />
+              <mxPoint x="605" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inheritMultipleChoiceStep" edge="1" parent="1" source="MultipleChoiceStep" style="strokeColor=#263B3A;strokeWidth=1.5;endSize=9;rounded=0;edgeStyle=none;fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;endSize=14;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="Step" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inheritNumbersStep" edge="1" parent="1" source="NumbersStep" style="strokeColor=#263B3A;strokeWidth=1.5;endSize=9;rounded=0;edgeStyle=none;fontFamily=Arial;fontSize=16;fontColor=#263B3A;whiteSpace=wrap;html=0;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;endSize=14;exitX=0.5;exitY=0;entryX=0.8;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="Step" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1274" y="455" />
+              <mxPoint x="935" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
