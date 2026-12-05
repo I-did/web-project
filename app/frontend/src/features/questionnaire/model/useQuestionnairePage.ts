@@ -1,11 +1,13 @@
 import { computed, ref } from 'vue';
-import { useRouter } from 'vue-router';
+import { useRoute, useRouter } from 'vue-router';
 import { MultipleChoiceStep, NumbersStep, SingleChoiceStep } from '@/entities/questionnaire/model/Step';
 import { useQuestionnaireStore } from '@/features/questionnaire/model/store';
 
 export function useQuestionnairePage() {
   const store = useQuestionnaireStore();
   const router = useRouter();
+  const route = useRoute();
+  if (route.query.reset === '1') store.reset();
   const error = ref('');
   const submissionError = ref('');
 
@@ -74,8 +76,9 @@ export function useQuestionnairePage() {
     submissionError.value = '';
     try {
       await store.submit();
+      await router.push('/cabinet');
     } catch (e) {
-      console.warn(e);
+      submissionError.value = e instanceof Error ? e.message : 'Не удалось сохранить анкету';
     }
   }
 
