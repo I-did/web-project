@@ -5,6 +5,7 @@ import type { Answer, QuestionnaireAnswers } from '@/entities/questionnaire/mode
 import { steps } from '@/entities/questionnaire/model/steps';
 import { pruneInvisibleAnswers } from '@shared/questionnaire/validate';
 import type { Macros } from '@shared/nutrition';
+import { api } from '@/shared/api/cabinet';
 
 export type { QuestionnaireAnswers };
 export type { Macros };
@@ -87,15 +88,15 @@ export const useQuestionnaireStore = defineStore('questionnaire', () => {
     loading.value = true;
     result.value = null;
     try {
-      const response = await fetch('http://localhost:8055/calc-nutrition/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(answers.value),
-      });
+      const data = await api<{ success: boolean; error?: string; nutrition: NutritionResult; meals: unknown }>(
+        '/calc-nutrition/submit',
+        {
+          method: 'POST',
+          body: JSON.stringify({ answers: answers.value }),
+        }
+      );
 
-      const data = await response.json();
-
-      if (!response.ok || data?.success === false) {
+      if (data?.success === false) {
         throw new Error(data?.error ?? 'Не удалось получить план питания');
       }
 
@@ -108,7 +109,14 @@ export const useQuestionnaireStore = defineStore('questionnaire', () => {
     }
   }
 
+  function reset() {
+    answers.value = {};
+    currentId.value = steps[0]?.id ?? 'goal';
+    result.value = null;
+  }
+
   return {
+    reset,
     answers,
     loading,
     result,

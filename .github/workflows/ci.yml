@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-node@v4
         if: steps.changes.outputs.relevant == 'true'
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
@@ -48,3 +48,22 @@ jobs:
       - name: Prettier (check only)
         if: steps.changes.outputs.relevant == 'true'
         run: npm run format:check
+
+  frontend-verification:
+    name: Frontend typecheck, unit tests and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/frontend/package-lock.json
+      - name: Install frontend dependencies
+        run: npm ci --prefix app/frontend
+      - name: TypeScript validation
+        run: npm run type-check --prefix app/frontend
+      - name: Unit tests
+        run: npm run test --prefix app/frontend
+      - name: Build frontend
+        run: npm run build-only --prefix app/frontend

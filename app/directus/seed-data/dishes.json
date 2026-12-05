@@ -11377,5 +11377,3654 @@
       }
     ],
     "dish_categories": []
+  },
+  {
+    "name": "Большая овсяная каша с бананом и орехами",
+    "calories": 500,
+    "ingredients": [
+      {
+        "name": "Овсяные хлопья",
+        "amount": 65,
+        "units": "гр."
+      },
+      {
+        "name": "Молоко овсяное",
+        "amount": 155,
+        "units": "мл."
+      },
+      {
+        "name": "Банан",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Грецкие орехи",
+        "amount": 15,
+        "units": "гр."
+      },
+      {
+        "name": "Семена чиа",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить овсяные хлопья на овсяном молоке.\n2. Добавить банан, орехи и семена чиа.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Овсяные панкейки с творогом и ягодами",
+    "calories": 530,
+    "ingredients": [
+      {
+        "name": "Овсяные хлопья",
+        "amount": 65,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Молоко коровье",
+        "amount": 75,
+        "units": "мл."
+      },
+      {
+        "name": "Творог",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Клубника",
+        "amount": 75,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Смешать хлопья, яйцо и молоко; испечь панкейки.\n2. Подать с творогом и клубникой.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 14
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 15
+        }
+      }
+    ]
+  },
+  {
+    "name": "Тосты с авокадо, яйцом и сыром",
+    "calories": 570,
+    "ingredients": [
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 105,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 70,
+        "units": "гр."
+      },
+      {
+        "name": "Сыр твёрдый",
+        "amount": 20,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Подсушить хлеб.\n2. Размять авокадо, сварить яйца.\n3. Собрать тосты и посыпать сыром.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Гречневая каша с грибами и яйцами",
+    "calories": 590,
+    "ingredients": [
+      {
+        "name": "Гречневая крупа",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Грибы",
+        "amount": 135,
+        "units": "гр."
+      },
+      {
+        "name": "Лук репчатый",
+        "amount": 40,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 90,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить гречку.\n2. Обжарить грибы с луком, добавить к каше.\n3. Подать с варёными яйцами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Большой омлет со шпинатом и хлебом",
+    "calories": 610,
+    "ingredients": [
+      {
+        "name": "Яйцо",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Фета",
+        "amount": 45,
+        "units": "гр."
+      },
+      {
+        "name": "Шпинат",
+        "amount": 70,
+        "units": "гр."
+      },
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Взбить яйца, приготовить омлет со шпинатом и фетой.\n2. Подать с хлебом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Рисовая каша с грушей и миндалём",
+    "calories": 670,
+    "ingredients": [
+      {
+        "name": "Рис сухой",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Молоко коровье",
+        "amount": 205,
+        "units": "мл."
+      },
+      {
+        "name": "Груша",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Миндаль",
+        "amount": 25,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить рис на молоке.\n2. Добавить нарезанную грушу и миндаль.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 14
+        }
+      }
+    ]
+  },
+  {
+    "name": "Творожная миска с гранолой и бананом",
+    "calories": 690,
+    "ingredients": [
+      {
+        "name": "Творог",
+        "amount": 195,
+        "units": "гр."
+      },
+      {
+        "name": "Овсяные хлопья",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Банан",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Мёд",
+        "amount": 15,
+        "units": "гр."
+      },
+      {
+        "name": "Тыквенные семечки",
+        "amount": 20,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Положить творог в миску.\n2. Добавить овсяные хлопья, банан, мёд и семечки.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 15
+        }
+      }
+    ]
+  },
+  {
+    "name": "Лаваш с яйцом, фасолью и авокадо",
+    "calories": 720,
+    "ingredients": [
+      {
+        "name": "Лаваш",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Фасоль варёная",
+        "amount": 105,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 65,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Приготовить яичницу и прогреть фасоль.\n2. Завернуть в лаваш с авокадо.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Киноа на завтрак с орехами и ягодами",
+    "calories": 750,
+    "ingredients": [
+      {
+        "name": "Киноа сухая",
+        "amount": 105,
+        "units": "гр."
+      },
+      {
+        "name": "Черника",
+        "amount": 125,
+        "units": "гр."
+      },
+      {
+        "name": "Грецкие орехи",
+        "amount": 35,
+        "units": "гр."
+      },
+      {
+        "name": "Мёд",
+        "amount": 20,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить киноа на воде.\n2. Смешать с ягодами, орехами и мёдом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Шакшука с фасолью и лавашом",
+    "calories": 790,
+    "ingredients": [
+      {
+        "name": "Яйцо",
+        "amount": 155,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 155,
+        "units": "гр."
+      },
+      {
+        "name": "Перец сладкий",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Фасоль варёная",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Лаваш",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Потушить томаты, перец и фасоль.\n2. Разбить яйца и довести под крышкой.\n3. Подать с лавашом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Овсяная каша с финиками и арахисовой пастой",
+    "calories": 800,
+    "ingredients": [
+      {
+        "name": "Овсяные хлопья",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Финики",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Арахисовая паста",
+        "amount": 35,
+        "units": "гр."
+      },
+      {
+        "name": "Банан",
+        "amount": 65,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить кашу на воде.\n2. Добавить финики и пасту перед подачей.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Сырники с йогуртом и ягодами — большая порция",
+    "calories": 840,
+    "ingredients": [
+      {
+        "name": "Творог",
+        "amount": 230,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Пшеничная мука",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Масло подсолнечное",
+        "amount": 10,
+        "units": "гр."
+      },
+      {
+        "name": "Йогурт греческий",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Клубника",
+        "amount": 110,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Смешать творог, яйцо и муку, сформировать сырники.\n2. Обжарить с небольшим количеством масла и подать с йогуртом и ягодами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 12
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 15
+        }
+      }
+    ]
+  },
+  {
+    "name": "Тёплый сэндвич с моцареллой и яйцом",
+    "calories": 870,
+    "ingredients": [
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 185,
+        "units": "гр."
+      },
+      {
+        "name": "Моцарелла",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 110,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Поджарить яйца.\n2. Собрать сэндвич с томатами и моцареллой.\n3. Прогреть на сковороде.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Гречневые блины с творогом и изюмом",
+    "calories": 930,
+    "ingredients": [
+      {
+        "name": "Гречневая крупа",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Творог",
+        "amount": 170,
+        "units": "гр."
+      },
+      {
+        "name": "Изюм",
+        "amount": 40,
+        "units": "гр."
+      },
+      {
+        "name": "Масло подсолнечное",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Замесить тесто из гречневой крупы, измельчённой в муку, яйца и воды.\n2. Испечь блины.\n3. Начинить творогом и изюмом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 15
+        }
+      }
+    ]
+  },
+  {
+    "name": "Завтрак с хумусом, яйцом и цельнозерновым хлебом",
+    "calories": 930,
+    "ingredients": [
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 155,
+        "units": "гр."
+      },
+      {
+        "name": "Хумус",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 130,
+        "units": "гр."
+      },
+      {
+        "name": "Огурцы",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 110,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Отварить яйца.\n2. Подать с хлебом, хумусом и свежими овощами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Рисовая каша с тыквой и орехами",
+    "calories": 550,
+    "ingredients": [
+      {
+        "name": "Рис сухой",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Тыква",
+        "amount": 125,
+        "units": "гр."
+      },
+      {
+        "name": "Грецкие орехи",
+        "amount": 20,
+        "units": "гр."
+      },
+      {
+        "name": "Изюм",
+        "amount": 30,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить рис с тыквой на воде.\n2. Добавить грецкие орехи и изюм.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Кускус с омлетом, авокадо и томатами",
+    "calories": 640,
+    "ingredients": [
+      {
+        "name": "Кускус сухой",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 90,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запарить кускус.\n2. Приготовить омлет.\n3. Подать с авокадо и томатами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Греческий йогурт с овсянкой и орехами",
+    "calories": 700,
+    "ingredients": [
+      {
+        "name": "Йогурт греческий",
+        "amount": 185,
+        "units": "гр."
+      },
+      {
+        "name": "Овсяные хлопья",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Миндаль",
+        "amount": 25,
+        "units": "гр."
+      },
+      {
+        "name": "Черника",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Мёд",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Смешать йогурт с овсяными хлопьями.\n2. Добавить ягоды, миндаль и мёд.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 12
+        }
+      }
+    ]
+  },
+  {
+    "name": "Авокадо-тосты с лососем и яйцом",
+    "calories": 780,
+    "ingredients": [
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 130,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Лосось",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 70,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Подсушить хлеб и приготовить яйцо.\n2. Выложить на хлеб авокадо, лосося и яйцо.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 18
+        }
+      }
+    ]
+  },
+  {
+    "name": "Сладкий овсяноблин с бананом и орехами",
+    "calories": 820,
+    "ingredients": [
+      {
+        "name": "Овсяные хлопья",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Банан",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Арахисовая паста",
+        "amount": 35,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Смешать хлопья с яйцом и водой.\n2. Испечь большой блин.\n3. Подать с бананом и пастой.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 1
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Рис с тофу и овощами — большая порция",
+    "calories": 530,
+    "ingredients": [
+      {
+        "name": "Рис сухой",
+        "amount": 70,
+        "units": "гр."
+      },
+      {
+        "name": "Тофу",
+        "amount": 120,
+        "units": "гр."
+      },
+      {
+        "name": "Брокколи",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Перец сладкий",
+        "amount": 70,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить рис.\n2. Обжарить тофу с брокколи и перцем.\n3. Соединить с рисом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Форель с запечённым картофелем",
+    "calories": 580,
+    "ingredients": [
+      {
+        "name": "Форель",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Картофель",
+        "amount": 215,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      },
+      {
+        "name": "Зелень",
+        "amount": 20,
+        "units": "гр."
+      },
+      {
+        "name": "Сок лимона",
+        "amount": 15,
+        "units": "мл."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь форель с лимоном.\n2. Рядом запечь картофель с маслом и зеленью.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 18
+        }
+      }
+    ]
+  },
+  {
+    "name": "Треска с киноа и брокколи",
+    "calories": 560,
+    "ingredients": [
+      {
+        "name": "Треска",
+        "amount": 155,
+        "units": "гр."
+      },
+      {
+        "name": "Киноа сухая",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Брокколи",
+        "amount": 135,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить киноа.\n2. Запечь треску и брокколи.\n3. Добавить оливковое масло.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 17
+        }
+      }
+    ]
+  },
+  {
+    "name": "Паста с нутом и томатным соусом",
+    "calories": 610,
+    "ingredients": [
+      {
+        "name": "Макароны сухие",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Нут варёный",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Томатная паста",
+        "amount": 45,
+        "units": "гр."
+      },
+      {
+        "name": "Лук репчатый",
+        "amount": 45,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить пасту.\n2. Потушить нут с томатной пастой и луком.\n3. Смешать и сбрызнуть маслом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Боул из гречки с грибами и фасолью",
+    "calories": 620,
+    "ingredients": [
+      {
+        "name": "Гречневая крупа",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Фасоль варёная",
+        "amount": 120,
+        "units": "гр."
+      },
+      {
+        "name": "Грибы",
+        "amount": 165,
+        "units": "гр."
+      },
+      {
+        "name": "Лук репчатый",
+        "amount": 65,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить гречку.\n2. Обжарить грибы с луком.\n3. Добавить фасоль и соединить.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Тёплый салат с булгуром и фетой",
+    "calories": 660,
+    "ingredients": [
+      {
+        "name": "Булгур сухой",
+        "amount": 90,
+        "units": "гр."
+      },
+      {
+        "name": "Фета",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Перец сладкий",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 125,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить булгур.\n2. Смешать с запечённым перцем, томатами и фетой.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Киноа с запечённым бататом и хумусом",
+    "calories": 680,
+    "ingredients": [
+      {
+        "name": "Киноа сухая",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Батат",
+        "amount": 165,
+        "units": "гр."
+      },
+      {
+        "name": "Хумус",
+        "amount": 90,
+        "units": "гр."
+      },
+      {
+        "name": "Шпинат",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь батат.\n2. Сварить киноа и подать с хумусом и шпинатом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Рис с креветками и авокадо",
+    "calories": 740,
+    "ingredients": [
+      {
+        "name": "Рис сухой",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Креветки",
+        "amount": 145,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить рис.\n2. Прогреть креветки.\n3. Подать с авокадо и томатами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "Запеканка из картофеля с грибами и сыром",
+    "calories": 750,
+    "ingredients": [
+      {
+        "name": "Картофель",
+        "amount": 375,
+        "units": "гр."
+      },
+      {
+        "name": "Грибы",
+        "amount": 195,
+        "units": "гр."
+      },
+      {
+        "name": "Сыр твёрдый",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Молоко коровье",
+        "amount": 140,
+        "units": "мл."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Нарезать картофель и грибы.\n2. Смешать с молоком и сыром.\n3. Запечь до готовности.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 14
+        }
+      }
+    ]
+  },
+  {
+    "name": "Лосось с кускусом и овощами",
+    "calories": 800,
+    "ingredients": [
+      {
+        "name": "Лосось",
+        "amount": 150,
+        "units": "гр."
+      },
+      {
+        "name": "Кускус сухой",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Кабачок",
+        "amount": 135,
+        "units": "гр."
+      },
+      {
+        "name": "Перец сладкий",
+        "amount": 90,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь лосося.\n2. Запарить кускус.\n3. Подать с овощами и маслом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 18
+        }
+      }
+    ]
+  },
+  {
+    "name": "Чечевичный рагу с хлебом и авокадо",
+    "calories": 820,
+    "ingredients": [
+      {
+        "name": "Чечевица сухая",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 165,
+        "units": "гр."
+      },
+      {
+        "name": "Лук репчатый",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить чечевицу с томатами и луком.\n2. Подать с хлебом и авокадо.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Фасолевое чили с рисом",
+    "calories": 860,
+    "ingredients": [
+      {
+        "name": "Фасоль варёная",
+        "amount": 215,
+        "units": "гр."
+      },
+      {
+        "name": "Рис сухой",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 160,
+        "units": "гр."
+      },
+      {
+        "name": "Перец сладкий",
+        "amount": 125,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Потушить фасоль с перцем и томатами.\n2. Подать с отварным рисом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Запечённый минтай с картофелем и горошком",
+    "calories": 890,
+    "ingredients": [
+      {
+        "name": "Минтай",
+        "amount": 255,
+        "units": "гр."
+      },
+      {
+        "name": "Картофель",
+        "amount": 415,
+        "units": "гр."
+      },
+      {
+        "name": "Горошек",
+        "amount": 200,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 25,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь рыбу с картофелем.\n2. Отварить горошек и заправить маслом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 17
+        }
+      }
+    ]
+  },
+  {
+    "name": "Тофу с лапшой и овощами",
+    "calories": 910,
+    "ingredients": [
+      {
+        "name": "Тофу",
+        "amount": 210,
+        "units": "гр."
+      },
+      {
+        "name": "Макароны сухие",
+        "amount": 120,
+        "units": "гр."
+      },
+      {
+        "name": "Брокколи",
+        "amount": 165,
+        "units": "гр."
+      },
+      {
+        "name": "Морковь",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Масло подсолнечное",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Отварить макароны.\n2. Обжарить тофу, брокколи и морковь.\n3. Смешать.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Большой омлет с картофелем и фетой",
+    "calories": 950,
+    "ingredients": [
+      {
+        "name": "Яйцо",
+        "amount": 195,
+        "units": "гр."
+      },
+      {
+        "name": "Картофель",
+        "amount": 365,
+        "units": "гр."
+      },
+      {
+        "name": "Фета",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 155,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь картофель.\n2. Приготовить омлет с овощами и фетой.\n3. Подать вместе.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Паста с тунцом и томатами",
+    "calories": 590,
+    "ingredients": [
+      {
+        "name": "Макароны сухие",
+        "amount": 90,
+        "units": "гр."
+      },
+      {
+        "name": "Тунец консервированный",
+        "amount": 120,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 130,
+        "units": "гр."
+      },
+      {
+        "name": "Лук репчатый",
+        "amount": 50,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить пасту.\n2. Прогреть тунец с томатами и луком.\n3. Смешать с пастой.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "Котлеты из нута с булгуром",
+    "calories": 680,
+    "ingredients": [
+      {
+        "name": "Нут варёный",
+        "amount": 150,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 55,
+        "units": "гр."
+      },
+      {
+        "name": "Булгур сухой",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      },
+      {
+        "name": "Зелень",
+        "amount": 25,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Размять нут и смешать с яйцом.\n2. Сформировать котлеты и запечь.\n3. Подать с булгуром.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Кускус с запечёнными овощами и сыром",
+    "calories": 770,
+    "ingredients": [
+      {
+        "name": "Кускус сухой",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Баклажан",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Кабачок",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Перец сладкий",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Фета",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь баклажан, кабачок и перец.\n2. Запарить кускус.\n3. Смешать с фетой.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Гречка с авокадо, яйцом и шпинатом",
+    "calories": 820,
+    "ingredients": [
+      {
+        "name": "Гречневая крупа",
+        "amount": 105,
+        "units": "гр."
+      },
+      {
+        "name": "Яйцо",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Шпинат",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить гречку и яйца.\n2. Подать со шпинатом, авокадо и маслом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Тёплая тарелка с бататом, фасолью и тофу",
+    "calories": 850,
+    "ingredients": [
+      {
+        "name": "Батат",
+        "amount": 285,
+        "units": "гр."
+      },
+      {
+        "name": "Фасоль варёная",
+        "amount": 185,
+        "units": "гр."
+      },
+      {
+        "name": "Тофу",
+        "amount": 185,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 125,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь батат.\n2. Прогреть фасоль и тофу.\n3. Подать вместе с овощами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 5
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Овощной плов с нутом",
+    "calories": 660,
+    "ingredients": [
+      {
+        "name": "Рис сухой",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Нут варёный",
+        "amount": 130,
+        "units": "гр."
+      },
+      {
+        "name": "Морковь",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Лук репчатый",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Обжарить морковь и лук.\n2. Добавить рис и нут, тушить до готовности.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Паста с лососем и шпинатом",
+    "calories": 680,
+    "ingredients": [
+      {
+        "name": "Макароны сухие",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Лосось",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Шпинат",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Сливки 10%",
+        "amount": 65,
+        "units": "мл."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить пасту.\n2. Прогреть лосося со шпинатом и сливками.\n3. Смешать.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 18
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Рисовый боул с тофу и авокадо",
+    "calories": 750,
+    "ingredients": [
+      {
+        "name": "Рис сухой",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Тофу",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Огурцы",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить рис.\n2. Обжарить тофу.\n3. Подать с авокадо и овощами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Киноа с красной фасолью и кукурузой",
+    "calories": 780,
+    "ingredients": [
+      {
+        "name": "Киноа сухая",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Фасоль варёная",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Кукуруза",
+        "amount": 90,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 125,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить киноа.\n2. Прогреть фасоль и кукурузу.\n3. Смешать с овощами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Форель с рисом и брокколи",
+    "calories": 800,
+    "ingredients": [
+      {
+        "name": "Форель",
+        "amount": 155,
+        "units": "гр."
+      },
+      {
+        "name": "Рис сухой",
+        "amount": 105,
+        "units": "гр."
+      },
+      {
+        "name": "Брокколи",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь форель.\n2. Сварить рис и приготовить брокколи на пару.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 18
+        }
+      }
+    ]
+  },
+  {
+    "name": "Булгур с чечевицей и овощами",
+    "calories": 870,
+    "ingredients": [
+      {
+        "name": "Булгур сухой",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Чечевица сухая",
+        "amount": 80,
+        "units": "гр."
+      },
+      {
+        "name": "Морковь",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Кабачок",
+        "amount": 150,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Отварить булгур и чечевицу.\n2. Потушить с овощами и маслом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Тёплая паста с грибами и сыром",
+    "calories": 860,
+    "ingredients": [
+      {
+        "name": "Макароны сухие",
+        "amount": 130,
+        "units": "гр."
+      },
+      {
+        "name": "Грибы",
+        "amount": 205,
+        "units": "гр."
+      },
+      {
+        "name": "Лук репчатый",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Сыр твёрдый",
+        "amount": 65,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить пасту.\n2. Обжарить грибы и лук.\n3. Смешать с сыром.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Гречка с креветками и овощами",
+    "calories": 940,
+    "ingredients": [
+      {
+        "name": "Гречневая крупа",
+        "amount": 140,
+        "units": "гр."
+      },
+      {
+        "name": "Креветки",
+        "amount": 215,
+        "units": "гр."
+      },
+      {
+        "name": "Перец сладкий",
+        "amount": 125,
+        "units": "гр."
+      },
+      {
+        "name": "Морковь",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 20,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Сварить гречку.\n2. Обжарить креветки с овощами.\n3. Подать с маслом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "Картофель с фасолью и фетой",
+    "calories": 980,
+    "ingredients": [
+      {
+        "name": "Картофель",
+        "amount": 475,
+        "units": "гр."
+      },
+      {
+        "name": "Фасоль варёная",
+        "amount": 215,
+        "units": "гр."
+      },
+      {
+        "name": "Фета",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь картофель.\n2. Прогреть фасоль.\n3. Добавить фету и зелень.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Тыквенное ризотто с сыром",
+    "calories": 710,
+    "ingredients": [
+      {
+        "name": "Рис сухой",
+        "amount": 105,
+        "units": "гр."
+      },
+      {
+        "name": "Тыква",
+        "amount": 150,
+        "units": "гр."
+      },
+      {
+        "name": "Сыр твёрдый",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Отварить рис с тыквой, постепенно подливая воду.\n2. Добавить сыр и масло.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      }
+    ]
+  },
+  {
+    "name": "Запечённый батат с нутом и авокадо",
+    "calories": 780,
+    "ingredients": [
+      {
+        "name": "Батат",
+        "amount": 300,
+        "units": "гр."
+      },
+      {
+        "name": "Нут варёный",
+        "amount": 155,
+        "units": "гр."
+      },
+      {
+        "name": "Авокадо",
+        "amount": 110,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запечь батат.\n2. Разогреть нут.\n3. Подать с авокадо и зеленью.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Кускус с тунцом и оливками",
+    "calories": 860,
+    "ingredients": [
+      {
+        "name": "Кускус сухой",
+        "amount": 120,
+        "units": "гр."
+      },
+      {
+        "name": "Тунец консервированный",
+        "amount": 160,
+        "units": "гр."
+      },
+      {
+        "name": "Оливки",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 135,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 10,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Запарить кускус.\n2. Смешать с тунцом, оливками и томатами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "Яблоко с ореховой пастой и хлебцами",
+    "calories": 190,
+    "ingredients": [
+      {
+        "name": "Яблоко",
+        "amount": 85,
+        "units": "гр."
+      },
+      {
+        "name": "Арахисовая паста",
+        "amount": 15,
+        "units": "гр."
+      },
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 25,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Нарезать яблоко и подать с пастой на хлебе.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Йогуртовый перекус с гранолой и ягодами",
+    "calories": 210,
+    "ingredients": [
+      {
+        "name": "Йогурт греческий",
+        "amount": 95,
+        "units": "гр."
+      },
+      {
+        "name": "Овсяные хлопья",
+        "amount": 25,
+        "units": "гр."
+      },
+      {
+        "name": "Клубника",
+        "amount": 55,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Смешать йогурт с овсяными хлопьями и ягодами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 12
+        }
+      }
+    ]
+  },
+  {
+    "name": "Хумус с овощами и лавашом",
+    "calories": 230,
+    "ingredients": [
+      {
+        "name": "Хумус",
+        "amount": 65,
+        "units": "гр."
+      },
+      {
+        "name": "Огурцы",
+        "amount": 65,
+        "units": "гр."
+      },
+      {
+        "name": "Лаваш",
+        "amount": 25,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Нарезать овощи и лаваш, подать с хумусом.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Авокадо с цельнозерновым тостом",
+    "calories": 250,
+    "ingredients": [
+      {
+        "name": "Авокадо",
+        "amount": 75,
+        "units": "гр."
+      },
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 55,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Подсушить хлеб и намазать авокадо.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Творог с изюмом и грецкими орехами",
+    "calories": 280,
+    "ingredients": [
+      {
+        "name": "Творог",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Изюм",
+        "amount": 15,
+        "units": "гр."
+      },
+      {
+        "name": "Грецкие орехи",
+        "amount": 15,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Смешать творог, изюм и рубленые орехи.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": [
+      {
+        "dish_categories_id": {
+          "id": 11
+        }
+      },
+      {
+        "dish_categories_id": {
+          "id": 15
+        }
+      }
+    ]
+  },
+  {
+    "name": "Банан и миндаль",
+    "calories": 300,
+    "ingredients": [
+      {
+        "name": "Банан",
+        "amount": 145,
+        "units": "гр."
+      },
+      {
+        "name": "Миндаль",
+        "amount": 30,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Подать банан с порцией миндаля.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Яйца с овощами и тостом",
+    "calories": 310,
+    "ingredients": [
+      {
+        "name": "Яйцо",
+        "amount": 100,
+        "units": "гр."
+      },
+      {
+        "name": "Цельнозерновой хлеб",
+        "amount": 60,
+        "units": "гр."
+      },
+      {
+        "name": "Помидоры",
+        "amount": 95,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Отварить яйца и подать с хлебом и овощами.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
+  },
+  {
+    "name": "Нутовые шарики с кунжутом",
+    "calories": 350,
+    "ingredients": [
+      {
+        "name": "Нут варёный",
+        "amount": 115,
+        "units": "гр."
+      },
+      {
+        "name": "Кунжут",
+        "amount": 20,
+        "units": "гр."
+      },
+      {
+        "name": "Масло оливковое",
+        "amount": 5,
+        "units": "гр."
+      }
+    ],
+    "status": "published",
+    "recipe": "1. Измельчить нут в пасту, смешать с кунжутом, сформировать шарики.\n2. Запечь до лёгкой корочки.",
+    "dish_types": [
+      {
+        "dish_types_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_types_id": {
+          "id": 4
+        }
+      }
+    ],
+    "dish_targets": [
+      {
+        "dish_targets_id": {
+          "id": 1
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 2
+        }
+      },
+      {
+        "dish_targets_id": {
+          "id": 3
+        }
+      }
+    ],
+    "dish_categories": []
   }
 ]

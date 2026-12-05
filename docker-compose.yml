@@ -41,7 +41,10 @@ services:
         node cli.js schema apply --yes /directus/seed-data/snapshot-docker.json
 
   directus:
-    image: directus/directus:12.5.0
+    build:
+      context: .
+      dockerfile: app/directus/Dockerfile
+    image: kbzhu-directus:local
     restart: unless-stopped
     ports:
       - '127.0.0.1:8055:8055'
@@ -50,10 +53,15 @@ services:
       PUBLIC_URL: http://localhost:8055
       CORS_ENABLED: 'true'
       CORS_ORIGIN: http://localhost:5173
-      EXTENSIONS_AUTO_RELOAD: 'true'
+      EXTENSIONS_AUTO_RELOAD: 'false'
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      MANAGER_EMAIL: ${MANAGER_EMAIL:-}
     volumes:
       - ./app/directus/uploads:/directus/uploads
-      - ./app/directus/extensions:/directus/extensions
     depends_on:
       directus-init:
         condition: service_completed_successfully
@@ -67,7 +75,7 @@ services:
       ADMIN_EMAIL: ${DIRECTUS_ADMIN_EMAIL:-admin@example.com}
       ADMIN_PASSWORD: ${DIRECTUS_ADMIN_PASSWORD:-admin12345}
     volumes:
-      - ./app:/seed-data:ro
+      - ./app/directus/seed-data:/seed-data:ro
       - ./app/directus/seed/seed.mjs:/seed/seed.mjs:ro
     depends_on:
       directus:
