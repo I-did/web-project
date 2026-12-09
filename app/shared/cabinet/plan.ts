@@ -47,14 +47,15 @@ export function buildPlan28(meals: Record<string, MealPool>): Plan28 {
       const pool = meals[key];
       const target = Number(pool?.target_calories) || 0;
       // Одиночные блюда и пары уже прошли проверку цели/исключённых продуктов.
-      const singles = (pool?.dishes ?? []).filter((dish) => Number(dish.calories) > 0)
+      const singles = (pool?.dishes ?? [])
+        .filter((dish) => Number(dish.calories) > 0)
         .map((dish) => ({ dishes: [dish], calories: Number(dish.calories) }));
-      const pairs = (pool?.combinations ?? []).filter((combo) =>
-        combo.dishes.length >= 2 && combo.dishes.every((dish) => Number(dish.calories) > 0),
-      ).map((combo) => ({
-        dishes: combo.dishes,
-        calories: combo.dishes.reduce((sum, dish) => sum + Number(dish.calories), 0),
-      }));
+      const pairs = (pool?.combinations ?? [])
+        .filter((combo) => combo.dishes.length >= 2 && combo.dishes.every((dish) => Number(dish.calories) > 0))
+        .map((combo) => ({
+          dishes: combo.dishes,
+          calories: combo.dishes.reduce((sum, dish) => sum + Number(dish.calories), 0),
+        }));
       const options = [...singles, ...pairs];
       // Последовательное циклическое чередование: одна анкета = один и тот же план.
       // Для второго перекуса смещаем вариант относительно первого, если это возможно.
@@ -66,7 +67,9 @@ export function buildPlan28(meals: Record<string, MealPool>): Plan28 {
         target_calories: target,
         calories: chosen?.calories ?? 0,
         dishes: chosen?.dishes ?? [],
-        ...(!chosen ? { warning: pool?.error || 'Нет подходящих блюд: требуется расширить каталог или изменить правила подбора' } : {}),
+        ...(!chosen
+          ? { warning: pool?.error || 'Нет подходящих блюд: требуется расширить каталог или изменить правила подбора' }
+          : {}),
       });
     }
     days.push({

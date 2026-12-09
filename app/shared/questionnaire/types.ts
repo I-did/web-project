@@ -2,9 +2,7 @@ export type Answer = string | string[] | number | undefined;
 export type QuestionnaireAnswers = Record<string, Answer>;
 export type Visibility = (answers: QuestionnaireAnswers) => boolean;
 
-export type ToggleResult =
-  | { ok: true; value: string[] }
-  | { ok: false; error: string };
+export type ToggleResult = { ok: true; value: string[] } | { ok: false; error: string };
 
 export type Choice = {
   value: string;
@@ -34,7 +32,7 @@ export type SingleChoiceStepDefinition = {
   hint: string;
   options: Choice[];
   visibleWhen?: Visibility;
-}
+};
 
 export type MultipleChoiceStepDefinition = {
   kind: 'multiple';
@@ -45,7 +43,7 @@ export type MultipleChoiceStepDefinition = {
   optional: boolean;
   maxSelected?: number;
   visibleWhen?: Visibility;
-}
+};
 
 export type NumbersStepDefinition = {
   kind: 'numbers';
@@ -54,9 +52,6 @@ export type NumbersStepDefinition = {
   hint: string;
   fields: NumberField[];
   visibleWhen?: Visibility;
-}
+};
 
-export type StepDefinition =
-  | SingleChoiceStepDefinition
-  | MultipleChoiceStepDefinition
-  | NumbersStepDefinition;
+export type StepDefinition = SingleChoiceStepDefinition | MultipleChoiceStepDefinition | NumbersStepDefinition;

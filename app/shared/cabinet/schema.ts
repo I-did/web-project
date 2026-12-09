@@ -26,7 +26,9 @@ export function ensureCabinetSchema(database: Database): Promise<void> {
         created_at timestamptz NOT NULL DEFAULT now(),
         CHECK (weight IS NOT NULL OR waist IS NOT NULL OR hips IS NOT NULL OR chest IS NOT NULL)
       )`);
-      await database.raw('CREATE INDEX IF NOT EXISTS kbzhu_measurements_user_idx ON kbzhu_measurements(user_id, measured_at)');
+      await database.raw(
+        'CREATE INDEX IF NOT EXISTS kbzhu_measurements_user_idx ON kbzhu_measurements(user_id, measured_at)'
+      );
       await database.raw(`CREATE TABLE IF NOT EXISTS kbzhu_progress_photos (
         id bigserial PRIMARY KEY,
         user_id uuid NOT NULL REFERENCES directus_users(id) ON DELETE CASCADE,
@@ -41,7 +43,10 @@ export function ensureCabinetSchema(database: Database): Promise<void> {
         status varchar(32) NOT NULL DEFAULT 'demo_unverified',
         created_at timestamptz NOT NULL DEFAULT now()
       )`);
-    })().catch((err) => { ready = undefined; throw err; });
+    })().catch((err) => {
+      ready = undefined;
+      throw err;
+    });
   }
   return ready;
 }
