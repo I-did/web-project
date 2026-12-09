@@ -1,28 +1,6 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { useRouter } from 'vue-router';
-import { api, setToken } from '@/shared/api/cabinet';
-const router = useRouter();
-const email = ref('');
-const password = ref('');
-const message = ref('');
-const loading = ref(false);
-async function login() {
-  loading.value = true;
-  message.value = '';
-  try {
-    const result = await api<{ data: { access_token: string } }>('/auth/login', {
-      method: 'POST',
-      body: JSON.stringify({ email: email.value, password: password.value }),
-    });
-    setToken(result.data.access_token);
-    await router.push('/cabinet');
-  } catch (error) {
-    message.value = error instanceof Error ? error.message : 'Ошибка входа';
-  } finally {
-    loading.value = false;
-  }
-}
+import { useLoginPage } from '@/features/login/model/useLoginPage';
+const { email, password, message, loading, login } = useLoginPage();
 </script>
 <template>
   <section class="mx-auto max-w-md px-4 py-12">

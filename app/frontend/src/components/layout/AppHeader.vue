@@ -1,11 +1,6 @@
 <script setup lang="ts">
-import { accessToken, setToken } from '@/shared/api/cabinet';
-import { useRouter } from 'vue-router';
-const router = useRouter();
-function logout() {
-  setToken('');
-  void router.push('/login');
-}
+import { useAppHeader } from '@/features/session/model/useAppHeader';
+const { accessToken, logout } = useAppHeader();
 </script>
 <template>
   <header

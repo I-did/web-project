@@ -1,32 +1,6 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue';
-import { useRouter } from 'vue-router';
-import { api, type Profile } from '@/shared/api/cabinet';
-const router = useRouter();
-const data = ref<Profile | null>(null);
-const error = ref('');
-const resetting = ref(false);
-onMounted(async () => {
-  try {
-    data.value = await api<Profile>('/member-cabinet/me');
-  } catch (e) {
-    error.value = String(e);
-  }
-});
-async function reset() {
-  if (!confirm('Удалить ответы анкеты, расчёт КБЖУ и подобранный план? История замеров и фотографии останутся.'))
-    return;
-  resetting.value = true;
-  try {
-    await api('/member-cabinet/reset-questionnaire', { method: 'POST' });
-    await router.push('/questionnaire?reset=1');
-  } catch (e) {
-    error.value = String(e);
-  } finally {
-    resetting.value = false;
-  }
-}
-const fmt = (n: unknown) => (typeof n === 'number' ? n.toLocaleString('ru-RU', { maximumFractionDigits: 1 }) : '—');
+import { useCabinetPage } from '@/features/cabinet/model/useCabinetPage';
+const { data, error, resetting, fmt, reset } = useCabinetPage();
 </script>
 <template>
   <section class="mx-auto max-w-5xl space-y-6 px-4 py-10">

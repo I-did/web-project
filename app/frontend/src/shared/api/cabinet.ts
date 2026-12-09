@@ -73,14 +73,7 @@ export type Profile = {
     updated_at: string;
   };
 };
-export type Measurement = {
-  id: number;
-  measured_at: string;
-  weight: number | null;
-  waist: number | null;
-  hips: number | null;
-  chest: number | null;
-};
+export type { Measurement } from '@/entities/measurement/model/types';
 export type ProgressPhoto = { id: number; file_id: string; created_at: string };
 
 export function todayLocal() {

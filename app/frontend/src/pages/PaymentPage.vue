@@ -1,27 +1,6 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { api } from '@/shared/api/cabinet';
-const name = ref('');
-const email = ref('');
-const loading = ref(false);
-const error = ref('');
-const result = ref('');
-async function submit() {
-  loading.value = true;
-  error.value = '';
-  result.value = '';
-  try {
-    const response = await api<{ request_id: number; status: string }>('/member-cabinet/payment-demo', {
-      method: 'POST',
-      body: JSON.stringify({ full_name: name.value, email: email.value }),
-    });
-    result.value = `Заявка №${response.request_id} отправлена менеджеру. Оплата не списывалась и доступ ещё не выдан.`;
-  } catch (e) {
-    error.value = String(e);
-  } finally {
-    loading.value = false;
-  }
-}
+import { usePaymentPage } from '@/features/payment/model/usePaymentPage';
+const { name, email, loading, error, result, submit } = usePaymentPage();
 </script>
 <template>
   <section class="mx-auto max-w-lg space-y-5 px-4 py-12">
