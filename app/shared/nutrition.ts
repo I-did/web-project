@@ -24,7 +24,7 @@ export interface NutritionResult {
 }
 
 const ACTIVITY_FACTORS = {
-  'inactive': 1.2,
+  inactive: 1.2,
   'medium-active': 1.375,
   'high-active': 1.725,
 } as const;
@@ -51,9 +51,7 @@ export function calculateNutrition(input: NutritionInput): NutritionResult {
   if (!goalFactor) throw new Error(`Неизвестная цель: ${input.goal}`);
 
   let bmr =
-    input.gender === 'male'
-      ? 10 * weight + 6.25 * height - 5 * age + 5
-      : 10 * weight + 6.25 * height - 5 * age - 161;
+    input.gender === 'male' ? 10 * weight + 6.25 * height - 5 * age + 5 : 10 * weight + 6.25 * height - 5 * age - 161;
 
   if (input.gender === 'female' && input.breastfeeding_children === 'y') {
     bmr += 500;

@@ -6,7 +6,6 @@ export function isStepVisible(step: StepDefinition, answers: QuestionnaireAnswer
 }
 
 export function coerceNumber(value: unknown): number | null {
-
   if (typeof value === 'number') return Number.isFinite(value) ? value : null;
 
   if (typeof value === 'string' && value.trim() !== '') {
@@ -17,11 +16,7 @@ export function coerceNumber(value: unknown): number | null {
   return null;
 }
 
-export function validateStepAnswer(
-  step: StepDefinition,
-  answers: QuestionnaireAnswers,
-): string | null {
-
+export function validateStepAnswer(step: StepDefinition, answers: QuestionnaireAnswers): string | null {
   if (step.kind === 'single') {
     const value = answers[step.id];
     return typeof value === 'string' && value ? null : 'Выберите один вариант.';
@@ -42,7 +37,6 @@ export function validateStepAnswer(
   }
 
   for (const field of step.fields) {
-
     const num = coerceNumber(answers[field.id]);
     if (num === null) {
       return `Укажите "${field.label.toLowerCase()}".`;
@@ -57,7 +51,6 @@ export function validateStepAnswer(
 }
 
 export function validateAll(answers: QuestionnaireAnswers): string | null {
-
   for (const step of STEPS) {
     if (!isStepVisible(step, answers)) continue;
     const error = validateStepAnswer(step, answers);
@@ -68,7 +61,6 @@ export function validateAll(answers: QuestionnaireAnswers): string | null {
 }
 
 export function pruneInvisibleAnswers(answers: QuestionnaireAnswers): void {
-
   for (const step of STEPS) {
     if (isStepVisible(step, answers)) continue;
     if (step.kind === 'numbers') {
@@ -77,14 +69,9 @@ export function pruneInvisibleAnswers(answers: QuestionnaireAnswers): void {
       delete answers[step.id];
     }
   }
-
 }
 
-export function toggleMultipleChoice(
-  current: string[],
-  value: string,
-  maxSelected?: number,
-): ToggleResult {
+export function toggleMultipleChoice(current: string[], value: string, maxSelected?: number): ToggleResult {
   const next =
     value === 'all'
       ? ['all']
@@ -95,6 +82,6 @@ export function toggleMultipleChoice(
   if (maxSelected && next.length > maxSelected) {
     return { ok: false, error: `Можно выбрать не более ${maxSelected} вариантов.` };
   }
-  
+
   return { ok: true, value: next };
 }

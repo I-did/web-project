@@ -77,8 +77,7 @@ export const STEPS: StepDefinition[] = [
       {
         value: 'high-active',
         label: 'Высокая активность',
-        description:
-          'Физическая занятость на работе. Тренировки 3–4 раза в неделю. Около 7000–10000 шагов в день.',
+        description: 'Физическая занятость на работе. Тренировки 3–4 раза в неделю. Около 7000–10000 шагов в день.',
       },
     ],
   },
@@ -123,8 +122,7 @@ export const STEPS: StepDefinition[] = [
       { value: 'tvorog', label: 'Творог' },
     ],
     optional: false,
-    visibleWhen: (a) =>
-      Array.isArray(a.excluded_categories) && a.excluded_categories.includes('molochnye-produkty'),
+    visibleWhen: (a) => Array.isArray(a.excluded_categories) && a.excluded_categories.includes('molochnye-produkty'),
   },
   {
     kind: 'multiple',

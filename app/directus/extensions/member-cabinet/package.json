@@ -1,0 +1,10 @@
+{
+  "name": "member-cabinet",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "directus:extension": {"type":"endpoint","path":"dist/index.js","source":"src/index.ts","host":"^12.0.0"},
+  "scripts": {"build":"directus-extension build","validate":"directus-extension validate"},
+  "dependencies": {"nodemailer":"^7.0.0"},
+  "devDependencies": {"@directus/extensions-sdk":"18.1.2","@types/nodemailer":"^7.0.0","@types/node":"^24.0.0","typescript":"~6.0.0"}
+}
