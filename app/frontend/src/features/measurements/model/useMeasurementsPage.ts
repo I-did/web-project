@@ -13,22 +13,27 @@ export function useMeasurementsPage() {
     return `${day}.${month}.${year}`;
   }
 
-  // Canvas используется только здесь — отдельный shared composable пока не нужен.
   function draw() {
     const el = canvas.value;
     if (!el) return;
+
     const ctx = el.getContext('2d');
     if (!ctx) return;
+
     const width = el.width;
     const height = el.height;
     ctx.clearRect(0, 0, width, height);
+
     const values = graphPoints.value.map((p) => Number(p[series.value]));
     if (values.length < 2) return;
+
     const lo = Math.min(...values);
     const hi = Math.max(...values);
     const span = Math.max(hi - lo, 1);
+
     ctx.strokeStyle = '#047857';
     ctx.lineWidth = 3;
+
     ctx.beginPath();
     values.forEach((v, index) => {
       const x = 35 + ((width - 70) * index) / (values.length - 1);
@@ -36,6 +41,7 @@ export function useMeasurementsPage() {
       if (index === 0) ctx.moveTo(x, y);
       else ctx.lineTo(x, y);
     });
+
     ctx.stroke();
     ctx.fillStyle = '#047857';
     values.forEach((v, index) => {
@@ -45,6 +51,7 @@ export function useMeasurementsPage() {
       ctx.arc(x, y, 4, 0, Math.PI * 2);
       ctx.fill();
     });
+
     ctx.fillStyle = '#334155';
     ctx.font = '12px sans-serif';
     ctx.fillText(String(hi), 4, 22);
@@ -55,12 +62,13 @@ export function useMeasurementsPage() {
     await nextTick();
     draw();
   });
+
   onMounted(async () => {
     try {
       await store.load();
       draw();
-    } catch {
-      /* Сообщение ошибки записано store.load(). */
+    } catch (error) {
+      console.log(error);
     }
   });
 

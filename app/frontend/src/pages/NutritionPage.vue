@@ -54,7 +54,7 @@ const { plan, error, loading, week, day, weeks, weekDays, selected, chooseWeek, 
           {{ Math.round(selected.target_calories) }} ккал
         </p>
         <p v-if="selected.warnings.length" class="mt-2 text-amber-700" role="status">
-          Для некоторых приёмов пищи не удалось подобрать блюда. Проверь ограничения анкеты и доступный каталог.
+          Для некоторых приемов пищи не удалось подобрать блюда
         </p>
       </div>
 

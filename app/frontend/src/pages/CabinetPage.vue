@@ -4,7 +4,7 @@ const { data, error, resetting, fmt, reset } = useCabinetPage();
 </script>
 <template>
   <section class="mx-auto max-w-5xl space-y-6 px-4 py-10">
-    <h1 class="text-3xl font-bold">Личный кабинет</h1>
+    <h1 class="text-3xl font-bold">Кабинет участника</h1>
     <p v-if="error" role="alert" class="text-red-700">{{ error }}</p>
     <div v-if="data" class="space-y-6">
       <div class="rounded-2xl bg-white p-6 shadow-sm">
@@ -41,14 +41,15 @@ const { data, error, resetting, fmt, reset } = useCabinetPage();
         >
       </template>
       <div v-else class="rounded-2xl bg-white p-6">
-        <p>Анкета ещё не заполнена.</p>
+        <p>Анкета еще не заполнена.</p>
         <RouterLink class="text-emerald-700 underline" to="/questionnaire">Пройти анкету</RouterLink>
       </div>
       <nav class="flex flex-wrap gap-4">
-        <RouterLink class="text-emerald-700 underline" to="/cabinet/measurements">Вес и замеры</RouterLink
-        ><RouterLink class="text-emerald-700 underline" to="/cabinet/photos">Фото-прогресс</RouterLink>
+        <RouterLink class="text-emerald-700 underline" to="/cabinet/measurements">Вес и параметры тела</RouterLink>
+        <RouterLink class="text-emerald-700 underline" to="/cabinet/photos">Фото-прогресс</RouterLink>
       </nav>
       <button
+        type="button"
         :disabled="resetting"
         class="rounded-lg border border-red-300 px-4 py-2 text-red-700 disabled:opacity-50"
         @click="reset"

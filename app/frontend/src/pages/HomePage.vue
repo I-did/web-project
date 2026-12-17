@@ -2,7 +2,7 @@
   <div class="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50/30 py-12 px-4 sm:px-6 lg:px-8">
     <div class="mx-auto max-w-6xl space-y-20">
       <section class="text-center">
-        <h1 class="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">КБЖУ</h1>
+        <h1 class="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">Фитнес-марафон</h1>
         <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-slate-600 sm:text-xl">
           Сервис помогает рассчитать суточную норму калорий, белков, жиров и углеводов и получить план питания по вашим
           данным.

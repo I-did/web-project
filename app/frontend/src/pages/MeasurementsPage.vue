@@ -5,7 +5,7 @@ const { records, series, form, saving, error, success, graphPoints, canvas, form
 <template>
   <section class="mx-auto max-w-5xl space-y-6 px-4 py-10">
     <h1 class="text-3xl font-bold">Вес и параметры тела</h1>
-    <p class="text-slate-600">Записи можно добавлять несколько раз в день — ограничение пока не включено.</p>
+    <!-- <p class="text-slate-600">Записи можно добавлять несколько раз в день — ограничение пока не включено.</p> -->
     <form class="grid gap-4 rounded-2xl bg-white p-6 shadow-sm sm:grid-cols-2" @submit.prevent="save">
       <label
         >Дата замера <input v-model="form.measured_at" type="date" required class="mt-1 w-full rounded-lg border p-3"
@@ -31,7 +31,7 @@ const { records, series, form, saving, error, success, graphPoints, canvas, form
           class="mt-1 w-full rounded-lg border p-3"
       /></label>
       <label
-        >Бёдра, см
+        >Бедра, см
         <input
           v-model="form.hips"
           type="number"
@@ -63,7 +63,7 @@ const { records, series, form, saving, error, success, graphPoints, canvas, form
         <select v-model="series" class="ml-2 rounded border p-2">
           <option value="weight">Вес</option>
           <option value="waist">Талия</option>
-          <option value="hips">Бёдра</option>
+          <option value="hips">Бедра</option>
           <option value="chest">Грудь</option>
         </select></label
       >
@@ -86,7 +86,7 @@ const { records, series, form, saving, error, success, graphPoints, canvas, form
               <th class="p-2">Дата</th>
               <th class="p-2">Вес</th>
               <th class="p-2">Талия</th>
-              <th class="p-2">Бёдра</th>
+              <th class="p-2">Бедра</th>
               <th class="p-2">Грудь</th>
             </tr>
           </thead>

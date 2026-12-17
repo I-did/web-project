@@ -6,6 +6,7 @@ export const accessToken = ref(typeof sessionStorage === 'undefined' ? '' : sess
 
 export function setToken(value: string) {
   accessToken.value = value;
+
   if (typeof sessionStorage !== 'undefined') {
     if (value) sessionStorage.setItem(TOKEN_KEY, value);
     else sessionStorage.removeItem(TOKEN_KEY);
@@ -14,14 +15,18 @@ export function setToken(value: string) {
 // eslint-disable-next-line no-undef
 export async function api<T>(path: string, init: RequestInit = {}): Promise<T> {
   const headers = new Headers(init.headers);
+
   if (accessToken.value) headers.set('Authorization', `Bearer ${accessToken.value}`);
   if (init.body && !(init.body instanceof FormData)) headers.set('Content-Type', 'application/json');
+
   const response = await fetch(`${apiBase}${path}`, { ...init, headers });
   const data = await response.json().catch(() => null);
+
   if (!response.ok) {
     const message = data?.error || data?.errors?.[0]?.message || `Ошибка HTTP ${response.status}`;
     throw new Error(typeof message === 'string' ? message : 'Не удалось выполнить запрос');
   }
+
   return data as T;
 }
 
@@ -73,6 +78,7 @@ export type Profile = {
     updated_at: string;
   };
 };
+
 export type { Measurement } from '@/entities/measurement/model/types';
 export type ProgressPhoto = { id: number; file_id: string; created_at: string };
 
