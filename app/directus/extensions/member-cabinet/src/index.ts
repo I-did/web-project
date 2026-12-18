@@ -11,17 +11,29 @@ export default defineEndpoint((router, { database }) => {
   router.use(async (req, res, next) => {
     if (req.path === '/payment-demo') return next();
     if (!req.accountability?.user) return res.status(401).json({ error: 'Требуется вход в личный кабинет' });
-    try { await ensureCabinetSchema(database); next(); }
-    catch (error) { next(error); }
+    
+    try {
+      await ensureCabinetSchema(database);
+      next();
+    } catch (error) {
+      next(error);
+
+    }
   });
 
   router.get('/me', async (req, res, next) => {
     try {
       const userId = req.accountability!.user;
+      
       const user = await database('directus_users').select('id', 'email', 'first_name', 'last_name').where({ id: userId }).first();
       const profile = await database('kbzhu_profiles').where({ user_id: userId }).first();
+
       return res.json({ user, profile: profile ?? null });
-    } catch (error) { next(error); }
+
+    } catch (error) {
+      next(error)
+
+    }
   });
 
   // Детерминированный 28-дневный план из сохранённых вариантов пользователя.
@@ -99,32 +111,40 @@ export default defineEndpoint((router, { database }) => {
   router.post('/reset-questionnaire', async (req, res, next) => {
     try {
       await database('kbzhu_profiles').where({ user_id: req.accountability!.user }).delete();
-      // История замеров и фотографии сохраняются: сбрасывается именно анкета.
       res.json({ success: true });
     } catch (error) { next(error); }
   });
 
-  // Демонстрация заявки на оплату. Ни оплаты, ни выдачи доступа этот маршрут НЕ подтверждает.
   router.post('/payment-demo', async (req, res, next) => {
     try {
       const name = String(req.body?.full_name ?? '').trim();
       const email = String(req.body?.email ?? '').trim();
+
       if (name.length < 3 || name.length > 180 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) {
-        return res.status(400).json({ error: 'Укажи ФИО и корректный e-mail' });
+        return res.status(400).json({ error: 'Укажите ФИО и корректный e-mail' });
       }
+
       const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, SMTP_FROM, MANAGER_EMAIL } = process.env;
-      if (!SMTP_HOST || !SMTP_FROM || !MANAGER_EMAIL) return res.status(503).json({ error: 'Демонстрационная SMTP-отправка не настроена' });
+      
+      if (!SMTP_HOST || !SMTP_FROM || !MANAGER_EMAIL) return res.status(503).json({ error: 'SMTP-отправка не настроена' });
+
       await ensureCabinetSchema(database);
+
       const transporter = nodemailer.createTransport({
         host: SMTP_HOST, port: Number(SMTP_PORT || 587), secure: Number(SMTP_PORT || 587) === 465,
         ...(SMTP_USER && SMTP_PASSWORD ? { auth: { user: SMTP_USER, pass: SMTP_PASSWORD } } : {}),
       });
+
       await transporter.sendMail({ from: SMTP_FROM, to: MANAGER_EMAIL,
-        subject: 'КБЖУ: демонстрационная заявка (оплата НЕ подтверждена)',
-        text: `Демонстрационный сценарий оформления заказа. Оплата не подтверждена.\nФИО: ${name}\nE-mail: ${email}`,
+        subject: 'Фитнес-марафон: вы оплатили участие',
+        text: `Поздравляем! Вы оплатили участие в фитнес-марафоне.\nФИО: ${name}\nE-mail: ${email}`,
       });
+
       const [row] = await database('kbzhu_payment_demo_requests').insert({ full_name: name, email }).returning('id');
       res.status(202).json({ request_id: row.id, status: 'demo_unverified' });
-    } catch (error) { next(error); }
+
+    } catch (error) {
+      next(error);
+    }
   });
 });

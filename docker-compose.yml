@@ -51,17 +51,28 @@ services:
     environment:
       <<: *directus-env
       PUBLIC_URL: http://localhost:8055
+      ACCESS_TOKEN_TTL: '2h'
+      REFRESH_TOKEN_TTL: '7d'
       CORS_ENABLED: 'true'
       CORS_ORIGIN: http://localhost:5173
       EXTENSIONS_AUTO_RELOAD: 'false'
-      SMTP_HOST: ${SMTP_HOST:-}
-      SMTP_PORT: ${SMTP_PORT:-587}
-      SMTP_USER: ${SMTP_USER:-}
-      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
-      SMTP_FROM: ${SMTP_FROM:-}
-      MANAGER_EMAIL: ${MANAGER_EMAIL:-}
+      EMAIL_TRANSPORT: 'smtp'
+      EMAIL_FROM: ${EMAIL_FROM}
+      EMAIL_SMTP_HOST: ${EMAIL_SMTP_HOST}
+      EMAIL_SMTP_PORT: ${EMAIL_SMTP_PORT}
+      EMAIL_SMTP_USER: ${EMAIL_SMTP_USER}
+      EMAIL_SMTP_PASSWORD: ${EMAIL_SMTP_PASSWORD}
+      EMAIL_SMTP_SECURE: 'false'
+      SMTP_FROM: ${EMAIL_FROM}
+      SMTP_HOST: ${EMAIL_SMTP_HOST}
+      SMTP_PORT: ${EMAIL_SMTP_PORT}
+      SMTP_USER: ${EMAIL_SMTP_USER}
+      SMTP_PASSWORD: ${EMAIL_SMTP_PASSWORD}
+      MANAGER_EMAIL: ${MANAGER_EMAIL}
     volumes:
       - ./app/directus/uploads:/directus/uploads
+      - ./app/directus/extensions:/directus/extensions
+      - ./app/directus/templates:/directus/templates
     depends_on:
       directus-init:
         condition: service_completed_successfully
