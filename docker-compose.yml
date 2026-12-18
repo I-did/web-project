@@ -63,11 +63,6 @@ services:
       EMAIL_SMTP_USER: ${EMAIL_SMTP_USER}
       EMAIL_SMTP_PASSWORD: ${EMAIL_SMTP_PASSWORD}
       EMAIL_SMTP_SECURE: 'false'
-      SMTP_FROM: ${EMAIL_FROM}
-      SMTP_HOST: ${EMAIL_SMTP_HOST}
-      SMTP_PORT: ${EMAIL_SMTP_PORT}
-      SMTP_USER: ${EMAIL_SMTP_USER}
-      SMTP_PASSWORD: ${EMAIL_SMTP_PASSWORD}
       MANAGER_EMAIL: ${MANAGER_EMAIL}
     volumes:
       - ./app/directus/uploads:/directus/uploads

@@ -2,31 +2,53 @@
 
 ## Как запустить
 
-```cmd
-git clone https://github.com/I-did/web-project.git
-cd web-project
-docker compose up -d
-cd app/frontend
-npm i
-npm run dev
-cd ../
-# Скопировать snapshot внутрь контейнера и накатить схему на directus
-docker compose cp ./snapshot.json directus:/directus/snapshot.json
-docker compose exec directus npx directus schema apply --yes /directus/snapshot.json
+**Требования:**
+- Node.js - версия 24.12.0 или выше.
+- Docker
+- Для проверки отправки почты нужно заполнить .env:
 ```
-Импортировать вручную через админку dish_*.json и в конце dishes.json
+EMAIL_SMTP_HOST=smtp.gmail.com
+EMAIL_SMTP_PORT=587
+EMAIL_SMTP_USER=email@gmail.com
+EMAIL_SMTP_PASSWORD="key"
+EMAIL_FROM="Фитнес-марафон <email@gmail.com>"
+MANAGER_EMAIL=email@gmail.com
+```
 
-- [Описание проекта](#описание-проекта)
-- [Контекст и проблематика](#контекст-и-проблематика)
-- [Видение, миссия, преимущества, амбиции проекта](#видение-миссия-преимущества-амбиции-проекта)
-  - [Видение проекта](#видение-проекта)
-  - [Миссия проекта](#миссия-проекта)
-  - [Преимущества](#преимущества-проекта)
-  - [Амбиции](#амбиции)
-  - [SMART-цель](#smart-цель)
-- [Спецификация](https://github.com/I-did/web-project/blob/main/docs/spec.md)
-- [Стратегия ветвления](https://github.com/I-did/web-project/blob/main/docs/github-strategy.md)
-- [User Stories](https://github.com/I-did/web-project/blob/main/docs/user-stories.md)
+**Автоматический запуск:**
+- Запустить Docker
+- git clone https://github.com/I-did/web-project.git
+- cd web-project
+- npm run dev
+
+**Если по какой-то причине автоматический запуск не удается:**
+- docker compose up -d
+- Подождать, пока станет доступен Directus http://localhost:8055/admin
+- cd app/frontend
+- npm i
+- npm run dev
+
+**После успешного запуска будут доступны:**
+- Веб-приложение: http://localhost:5173
+- Панель администратора Directus: http://localhost:8055/admin
+
+**Логин в админку по умолчанию:** admin@example.com
+**Пароль в админку по умолчанию:** admin12345
+
+## Содержание
+
+- [Учебный проект](#учебный-проект)
+  - [Как запустить](#как-запустить)
+  - [Содержание](#содержание)
+  - [Описание проекта](#описание-проекта)
+  - [Контекст и проблематика](#контекст-и-проблематика)
+  - [Видение, миссия, преимущества, амбиции проекта](#видение-миссия-преимущества-амбиции-проекта)
+    - [Видение проекта](#видение-проекта)
+    - [Миссия проекта](#миссия-проекта)
+    - [Преимущества проекта](#преимущества-проекта)
+    - [Амбиции](#амбиции)
+    - [SMART-цель](#smart-цель)
+  - [Доработка личного кабинета (декабрь 2026)](#доработка-личного-кабинета-декабрь-2026)
 
 ## Описание проекта
 

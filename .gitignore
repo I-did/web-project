@@ -10,3 +10,5 @@ temp/
 .env
 .env.*
 !.env.example
+!app/directus/extensions/calc-nutrition/dist
+!app/directus/extensions/member-cabinet/dist
