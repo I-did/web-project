@@ -24,86 +24,129 @@ const {
   back,
   next,
 } = useQuestionnairePage();
+
+function submitStep() {
+  if (loading.value || !showContinue.value) return;
+
+  void next();
+}
 </script>
 
 <template>
-  <section class="py-10 sm:py-16">
-    <div class="mx-auto max-w-2xl px-4 sm:px-6">
-      <div class="mb-6">
-        <div class="mb-2 flex items-center justify-between text-xs font-medium uppercase tracking-wider text-slate-500">
-          <span>Прогресс</span>
-          <span>{{ stepLabel }}</span>
-        </div>
-        <div
-          class="h-2 w-full overflow-hidden rounded-full bg-slate-200"
-          role="progressbar"
-          :aria-valuenow="progress"
-          aria-valuemin="0"
-          aria-valuemax="100"
-        >
-          <div
-            class="h-full rounded-full bg-emerald-500 transition-all duration-300"
-            :style="{ width: progress + '%' }"
-          ></div>
-        </div>
-      </div>
+  <section class="bg-slate-50 px-4 py-10 sm:px-6 lg:py-12">
+    <div class="mx-auto max-w-2xl">
+      <!-- Заголовок страницы -->
+      <header class="mb-8">
+        <h1 class="text-3xl font-bold tracking-tight text-slate-900">Персональная анкета</h1>
 
-      <div
+        <p class="mt-2 text-sm leading-relaxed text-slate-500 sm:text-base">
+          Ответьте на вопросы для формирования персонального плана питания.
+        </p>
+      </header>
+
+      <!-- Карточка анкеты -->
+      <form
         v-if="current"
-        class="rounded-3xl border border-slate-200/70 bg-white p-6 shadow-lg shadow-slate-200/40 sm:p-8 lg:p-10"
+        class="overflow-hidden rounded-2xl border border-slate-200 bg-white"
+        novalidate
+        @submit.prevent="submitStep"
       >
-        <span class="text-xs font-semibold uppercase tracking-widest text-emerald-600">Шаг {{ stepNumber }}</span>
-        <h1 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">{{ current.title }}</h1>
-        <p class="mt-2 leading-relaxed text-slate-600">{{ current.hint }}</p>
+        <!-- Индикатор прогресса -->
+        <div class="border-b border-slate-100 px-5 py-5 sm:px-8">
+          <div class="flex items-center justify-between gap-4">
+            <span class="text-sm font-medium text-slate-700">
+              {{ stepLabel }}
+            </span>
+          </div>
 
-        <div v-if="numberFields.length" class="mt-6 grid gap-4 sm:grid-cols-2">
-          <FieldInput
-            v-for="field in numberFields"
-            :id="field.id"
-            :key="field.id"
-            :label="field.label"
-            type="number"
-            required
-            :model-value="fieldValue(field.id)"
-            :placeholder="field.placeholder"
-            :min="field.min"
-            :max="field.max"
-            :unit="field.unit"
-            @update:model-value="(value) => updateField(field.id, value)"
-          />
-        </div>
-
-        <div v-else class="mt-6 flex flex-col gap-3">
-          <ChoiceCard
-            v-for="option in choiceOptions"
-            :key="option.value"
-            :title="option.label"
-            :description="option.description"
-            :selected="isSelected(option.value)"
-            :multiple="isMultiple"
-            :disabled="loading"
-            @select="choose(option.value)"
-          />
-        </div>
-
-        <div v-if="error || submissionError" class="mt-5 flex flex-col gap-2">
-          <StatusMessage v-if="error" type="error">{{ error }}</StatusMessage>
-          <StatusMessage v-if="submissionError" type="error">{{ submissionError }}</StatusMessage>
-        </div>
-
-        <div class="mt-8 flex items-center justify-between gap-4 border-t border-slate-100 pt-6">
-          <button
-            v-if="stepNumber !== '01'"
-            class="cursor-pointer text-sm font-medium text-slate-500 transition-colors hover:text-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
-            :disabled="loading"
-            @click="back"
+          <div
+            class="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-slate-100"
+            role="progressbar"
+            aria-label="Текущий шаг анкеты"
+            :aria-valuenow="progress"
+            :aria-valuetext="stepLabel"
+            aria-valuemin="0"
+            aria-valuemax="100"
           >
-            Назад
-          </button>
-
-          <BaseButton v-if="showContinue" :loading="loading" @click="next">Продолжить</BaseButton>
+            <div
+              class="h-full rounded-full bg-emerald-700 transition-all duration-300"
+              :style="{ width: progress + '%' }"
+            />
+          </div>
         </div>
-      </div>
+
+        <!-- Содержимое текущего шага -->
+        <div :key="current.id" class="p-5 sm:p-8">
+          <h2 id="question-title" class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            {{ current.title }}
+          </h2>
+
+          <p v-if="current.hint" class="mt-2 text-sm leading-relaxed text-slate-500 sm:text-base">
+            {{ current.hint }}
+          </p>
+
+          <p v-else-if="!showContinue" class="mt-2 text-sm text-slate-500">Выберите один вариант.</p>
+
+          <fieldset class="mt-6 min-w-0" :disabled="loading" aria-labelledby="question-title">
+            <!-- Числовые поля -->
+            <div v-if="numberFields.length" class="grid gap-5 sm:grid-cols-2">
+              <FieldInput
+                v-for="field in numberFields"
+                :id="field.id"
+                :key="field.id"
+                :label="field.label"
+                type="number"
+                required
+                :model-value="fieldValue(field.id)"
+                :placeholder="field.placeholder"
+                :min="field.min"
+                :max="field.max"
+                :unit="field.unit"
+                @update:model-value="(value) => updateField(field.id, value)"
+              />
+            </div>
+
+            <!-- Варианты ответа -->
+            <div v-else class="flex flex-col gap-3">
+              <ChoiceCard
+                v-for="option in choiceOptions"
+                :key="option.value"
+                :title="option.label"
+                :description="option.description"
+                :selected="isSelected(option.value)"
+                :multiple="isMultiple"
+                :disabled="loading"
+                @select="choose(option.value)"
+              />
+            </div>
+          </fieldset>
+
+          <!-- Ошибки -->
+          <div v-if="error || submissionError" class="mt-6 space-y-3">
+            <StatusMessage v-if="error" type="error">
+              {{ error }}
+            </StatusMessage>
+
+            <StatusMessage v-if="submissionError" type="error">
+              {{ submissionError }}
+            </StatusMessage>
+          </div>
+        </div>
+
+        <!-- Навигация -->
+        <div
+          v-if="stepNumber !== '01' || showContinue"
+          class="flex items-center justify-between gap-4 border-t border-slate-100 bg-slate-50/50 px-5 py-5 sm:px-8"
+        >
+          <BaseButton v-if="stepNumber !== '01'" type="button" variant="secondary" :disabled="loading" @click="back">
+            Назад
+          </BaseButton>
+
+          <BaseButton v-if="showContinue" :loading="loading" class="ml-auto" type="submit">
+            {{ loading ? 'Формируем план…' : 'Продолжить' }}
+          </BaseButton>
+        </div>
+      </form>
     </div>
   </section>
 </template>
