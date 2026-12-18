@@ -10,7 +10,9 @@
     "lint": "eslint . --ext .js,.ts,.vue --no-error-on-unmatched-pattern",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "prepare": "husky"
+    "prepare": "husky",
+    "dev": "node start-dev.mjs",
+    "stop": "docker compose down"
   },
   "lint-staged": {
     "app/frontend/**/*.{js,ts,vue}": [
