@@ -124,18 +124,18 @@ export default defineEndpoint((router, { database }) => {
         return res.status(400).json({ error: 'Укажите ФИО и корректный e-mail' });
       }
 
-      const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, SMTP_FROM, MANAGER_EMAIL } = process.env;
+      const { EMAIL_FROM, EMAIL_SMTP_HOST, EMAIL_SMTP_PORT, EMAIL_SMTP_USER, EMAIL_SMTP_PASSWORD, MANAGER_EMAIL } = process.env;
       
-      if (!SMTP_HOST || !SMTP_FROM || !MANAGER_EMAIL) return res.status(503).json({ error: 'SMTP-отправка не настроена' });
+      if (!EMAIL_SMTP_HOST || !EMAIL_FROM || !MANAGER_EMAIL) return res.status(503).json({ error: 'SMTP-отправка не настроена' });
 
       await ensureCabinetSchema(database);
 
       const transporter = nodemailer.createTransport({
-        host: SMTP_HOST, port: Number(SMTP_PORT || 587), secure: Number(SMTP_PORT || 587) === 465,
-        ...(SMTP_USER && SMTP_PASSWORD ? { auth: { user: SMTP_USER, pass: SMTP_PASSWORD } } : {}),
+        host: EMAIL_SMTP_HOST, port: Number(EMAIL_SMTP_PORT || 587), secure: Number(EMAIL_SMTP_PORT || 587) === 465,
+        ...(EMAIL_SMTP_USER && EMAIL_SMTP_PASSWORD ? { auth: { user: EMAIL_SMTP_USER, pass: EMAIL_SMTP_PASSWORD } } : {}),
       });
 
-      await transporter.sendMail({ from: SMTP_FROM, to: MANAGER_EMAIL,
+      await transporter.sendMail({ from: EMAIL_FROM, to: MANAGER_EMAIL,
         subject: 'Фитнес-марафон: вы оплатили участие',
         text: `Поздравляем! Вы оплатили участие в фитнес-марафоне.\nФИО: ${name}\nE-mail: ${email}`,
       });
