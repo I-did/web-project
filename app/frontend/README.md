@@ -1,67 +1,44 @@
-# .
+# Веб-приложение фитнес-марафона
 
-This template should help get you started developing with Vue 3 in Vite.
+[Запуск всего проекта](../../README.md) включает Directus и PostgreSQL. Для работы только с интерфейсом при запущенном сервере выполните в папке `app/frontend` следующие команды.
 
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+```bash
+npm ci --include=dev
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+Адрес сервера задается в `.env` переменной `VITE_DIRECTUS_URL`. Для локального запуска используйте `http://localhost:8055`.
 
-```sh
-npm run build
-```
+## Страницы
 
-### Run Unit Tests with [Vitest](https://vitest.dev/)
+| Путь | Назначение |
+|---|---|
+| `/` | Главная страница |
+| `/login` | Вход по электронной почте и паролю |
+| `/payment` | Демонстрационная заявка |
+| `/questionnaire` | Анкета участника |
+| `/cabinet` | Профиль и КБЖУ |
+| `/cabinet/nutrition` | Выбор недели, дня и просмотр блюд |
+| `/cabinet/measurements` | Дневник замеров и графики |
+| `/cabinet/photos` | Фотографии участника |
 
-```sh
-npm run test:unit
-```
+Без токена Vue Router направляет посетителя с анкеты и страниц кабинета на страницу входа. Модуль `src/shared/api/cabinet.ts` хранит токен в `sessionStorage` и добавляет его к запросам. Сервер проверяет пользователя отдельно.
 
-### Run End-to-End Tests with [Playwright](https://playwright.dev)
+## Структура исходного кода
 
-```sh
-# Install browsers for the first run
-npx playwright install
+- `src/pages` содержит страницы, `src/router` связывает их с адресами.
+- В `src/features` у каждого сценария есть своя папка. Хранилища Pinia отвечают за данные, функции вида `useNutritionPage` связывают их с действиями на странице.
+- В `src/entities` находятся типы и модели анкеты и замеров. Общие правила анкеты вынесены в `../shared/questionnaire`.
+- В `src/components/layout` находятся шапка и подвал, в `src/shared/ui` лежат общие элементы форм.
 
-# When testing on CI, must build the project first
-npm run build
+## Проверки
 
-# Runs the end-to-end tests
-npm run test:e2e
-# Runs the tests only on Chromium
-npm run test:e2e -- --project=chromium
-# Runs the tests of a specific file
-npm run test:e2e -- tests/example.spec.ts
-# Runs the tests in debug mode
-npm run test:e2e -- --debug
-```
+| Команда | Назначение |
+|---|---|
+| `npm run type-check` | Проверка типов TypeScript и компонентов Vue |
+| `npm test` | Тесты Vitest |
+| `npm run test:watch` | Повторный запуск тестов при изменениях |
+| `npm run build` | Проверка типов и сборка приложения |
+| `npm run preview` | Просмотр готовой сборки |
+
+[Сценарии проверки приложения](../../docs/tests/test-cases.md)
